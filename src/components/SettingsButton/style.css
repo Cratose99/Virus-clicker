@@ -1,22 +1,22 @@
 .settings-logo{
     width: 20vw;
     right: 2vw;
-    top: 1.2vh;
+    top: calc(1.2vh + env(safe-area-inset-top));
     position: absolute;
-    z-index: 2;
+    z-index: 18;
 }
 
 .settings-gear{
     width: 5vw;
     position: absolute;
     right: 24vw;
-    top: 1vh;
-    z-index: 2;
+    top: calc(1vh + env(safe-area-inset-top));
+    z-index: 18;
 }
 .settings-button{
     border: 0;
     padding: 0;
-   
- 
+    background: transparent;
+    z-index: 18;
 }
 

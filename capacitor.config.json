@@ -1,0 +1,15 @@
+{
+  "appId": "com.virusclicker.app",
+  "appName": "Virus Clicker",
+  "webDir": "build",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#000000",
+  "ios": {
+    "contentInset": "automatic",
+    "preferredContentMode": "mobile"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#000000"
+  }
+}

@@ -1,22 +1,19 @@
 import React from "react";
 import "./style.css";
+import Awardslogo from "../../assets/Awards_Blue.PNG";
 import Achievements from "../Achievements";
 import Leaderboards from "../Leaderboards";
 
-
 function PageAwards() {
   return (
-    <div>
-      <div className="row awardsPage">
-        <h1>
-          Awards
-        </h1>
+    <div className="awardsPage">
+      <div className="awardsheader">
+        <img className="Pageawards-logo" src={Awardslogo} alt="Awards" />
       </div>
-      <div className="row">
+      <div className="awardsscroll">
         <Achievements />
-      </div>
-      <div className="row">
         <Leaderboards />
+        <div className="storeempty"></div>
       </div>
     </div>
   );

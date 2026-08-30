@@ -4,67 +4,32 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faVirus } from "@fortawesome/free-solid-svg-icons";
 import { faStore } from "@fortawesome/free-solid-svg-icons";
 import { faMedal } from "@fortawesome/free-solid-svg-icons";
+import { useGame } from "../../game/GameContext";
 
 function Navbar() {
-  function DisplayAwards() {
-    const dspStore = document.querySelector(".storePage");
-    const dspClicker = document.querySelector(".clickerPage");
-    const dspAwards = document.querySelector(".awardsPage");
-    const descclose = document.querySelector(".storecarddesc");
-    const cardarrowup = document.querySelector(".arrowup");
-    const cardarrowdown = document.querySelector(".arrowdown");
+  const { page, setPage, setSettingsOpen } = useGame();
 
-    dspAwards.style.display = "block";
-    dspClicker.style.display = "none";
-    dspStore.style.display = "none";
-    descclose.style.display = "none";
-
-    if (cardarrowup.style.display === "block") {
-      cardarrowup.style.display = "none";
-      cardarrowdown.style.display = "block";
-    }else{
-      return
-    }
-  }
-  function DisplayClicker() {
-    const dspStore = document.querySelector(".storePage");
-    const dspClicker = document.querySelector(".clickerPage");
-    const dspAwards = document.querySelector(".awardsPage");
-    const descclose = document.querySelector(".storecarddesc");
-    const cardarrowup = document.querySelector(".arrowup");
-    const cardarrowdown = document.querySelector(".arrowdown");
-
-    
-
-    dspClicker.style.display = "block";
-    dspAwards.style.display = "none";
-    dspStore.style.display = "none";
-    descclose.style.display = "none";
-
-
-    if (cardarrowup.style.display === "block") {
-      cardarrowup.style.display = "none";
-      cardarrowdown.style.display = "block";
-    }else{
-      return
-    }
-  }
-  function DisplayStore() {
-    const dspStore = document.querySelector(".storePage");
-    const dspClicker = document.querySelector(".clickerPage");
-    const dspAwards = document.querySelector(".awardsPage");
-
-    dspStore.style.display = "block";
-    dspAwards.style.display = "none";
-    dspClicker.style.display = "none";
+  function goTo(nextPage) {
+    setSettingsOpen(false);
+    setPage(nextPage);
   }
 
   return (
-    <div>
+    <div className="game-tabbar">
       <div className="tabbar tabbar--material">
         <label className="tabbar__item tabbar--material__item">
-          <input type="radio" name="tabbar-material-b" onClick={DisplayStore} />
-          <button className="tabbar__button tabbar--material__button storeBtn">
+          <input
+            type="radio"
+            name="tabbar-material-b"
+            checked={page === "store"}
+            onChange={() => goTo("store")}
+          />
+          <button
+            type="button"
+            className="tabbar__button tabbar--material__button storeBtn"
+            onClick={() => goTo("store")}
+            aria-label="Store"
+          >
             <i>
               <FontAwesomeIcon icon={faStore} size="2x" color="#29bcd6" />
             </i>
@@ -75,12 +40,17 @@ function Navbar() {
           <input
             type="radio"
             name="tabbar-material-b"
-            onClick={DisplayClicker}
-            defaultChecked
+            checked={page === "clicker"}
+            onChange={() => goTo("clicker")}
           />
-          <button className="tabbar__button tabbar--material__button clickerBtn">
+          <button
+            type="button"
+            className="tabbar__button tabbar--material__button clickerBtn"
+            onClick={() => goTo("clicker")}
+            aria-label="Clicker"
+          >
             <i>
-              <FontAwesomeIcon icon={faVirus} size="2x" color="#29bcd6" />{" "}
+              <FontAwesomeIcon icon={faVirus} size="2x" color="#29bcd6" />
             </i>
           </button>
         </label>
@@ -89,9 +59,15 @@ function Navbar() {
           <input
             type="radio"
             name="tabbar-material-b"
-            onClick={DisplayAwards}
+            checked={page === "awards"}
+            onChange={() => goTo("awards")}
           />
-          <button className="tabbar__button tabbar--material__button awardBtn ">
+          <button
+            type="button"
+            className="tabbar__button tabbar--material__button awardBtn"
+            onClick={() => goTo("awards")}
+            aria-label="Awards"
+          >
             <i>
               <FontAwesomeIcon icon={faMedal} size="2x" color="#29bcd6" />
             </i>

@@ -1,61 +1,72 @@
-
 [
-
-    {
-        "id": 1,
-        "name": "Bat",
-        "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/batpixel_tqmca8.png",
-        "description": "Nothing bad can happen from infecting a bat, no one will eat that.. will they?",
-        "background":"https://res.cloudinary.com/dbwbzapre/image/upload/v1586134081/batbackgroundpixel_jxxeup.png"
-
-    },
-    {
-        "id": 2,
-        "name": "Shopper",
-        "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/shopperpixel_xqaqyj.png",
-        "description": "Imma shopper",
-        "background":"https://res.cloudinary.com/dbwbzapre/image/upload/v1586148054/shopperbackgroundpixel_qhkays.png"
-
-    },
-    {
-        "id": 3,
-        "name": "Restraunt",
-        "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/restrauntpixel_yvm54b.png",
-        "description": "Imma restraunt",
-        "background":"https://res.cloudinary.com/dbwbzapre/image/upload/v1586148047/restrauntbackgroundpixel_ygj6km.png"
-
-    },
-    {
-        "id": 4,
-        "name": "Hotel",
-        "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/hotelpixel_glhmkg.png",
-        "description": "Imma hotel",
-        "background":"https://res.cloudinary.com/dbwbzapre/image/upload/v1586148033/hotelbackgroundpixel_yusfza.png"
-
-    },
-    {
-        "id": 5,
-        "name": "Airport",
-        "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/airportpixel_hgkkco.png",
-        "description": "Imma airport",
-        "background":"https://res.cloudinary.com/dbwbzapre/image/upload/v1586147967/airportbackgroundpixel_e73atq.png"
-
-    },
-    {
-        "id": 6,
-        "name": "Town",
-        "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586075441/townpixel2_qjj8pb.png",
-        "description": "Imma town",
-        "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586148065/townbackgroundpixel_n0yjfq.png"
-
-    },
-    {
-        "id": 7,
-        "name": "City",
-        "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/citypixel_iweud2.png",
-        "description": "Imma city",
-        "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586147990/citybackgroundpixel_jck0tg.png"
-
-    }
-    
+  {
+    "id": 1,
+    "name": "Bat",
+    "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/batpixel_tqmca8.png",
+    "description": "Nothing bad can happen from infecting a bat. No one will eat that... will they?",
+    "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586134081/batbackgroundpixel_jxxeup.png",
+    "baseCost": 15,
+    "baseRate": 0.1,
+    "clickBonus": 0
+  },
+  {
+    "id": 2,
+    "name": "Shopper",
+    "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/shopperpixel_xqaqyj.png",
+    "description": "One crowded aisle and the outbreak has a shopping list.",
+    "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586148054/shopperbackgroundpixel_qhkays.png",
+    "baseCost": 100,
+    "baseRate": 1,
+    "clickBonus": 0.2
+  },
+  {
+    "id": 3,
+    "name": "Restaurant",
+    "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/restrauntpixel_yvm54b.png",
+    "description": "Shared plates, shared fate. Dinner is served.",
+    "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586148047/restrauntbackgroundpixel_ygj6km.png",
+    "baseCost": 1100,
+    "baseRate": 8,
+    "clickBonus": 0.5
+  },
+  {
+    "id": 4,
+    "name": "Hotel",
+    "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/hotelpixel_glhmkg.png",
+    "description": "Guests check in. The virus never checks out.",
+    "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586148033/hotelbackgroundpixel_yusfza.png",
+    "baseCost": 12000,
+    "baseRate": 47,
+    "clickBonus": 1
+  },
+  {
+    "id": 5,
+    "name": "Airport",
+    "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/airportpixel_hgkkco.png",
+    "description": "Boarding passes for every continent. Fasten your seatbelts.",
+    "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586147967/airportbackgroundpixel_e73atq.png",
+    "baseCost": 130000,
+    "baseRate": 260,
+    "clickBonus": 2
+  },
+  {
+    "id": 6,
+    "name": "Town",
+    "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586075441/townpixel2_qjj8pb.png",
+    "description": "Main street, little league, and a very busy clinic.",
+    "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586148065/townbackgroundpixel_n0yjfq.png",
+    "baseCost": 1400000,
+    "baseRate": 1400,
+    "clickBonus": 5
+  },
+  {
+    "id": 7,
+    "name": "City",
+    "image": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586064063/citypixel_iweud2.png",
+    "description": "Skyline, subway, stadium. The perfect petri dish.",
+    "background": "https://res.cloudinary.com/dbwbzapre/image/upload/v1586147990/citybackgroundpixel_jck0tg.png",
+    "baseCost": 20000000,
+    "baseRate": 7800,
+    "clickBonus": 10
+  }
 ]

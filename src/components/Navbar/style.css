@@ -1,26 +1,25 @@
-.navbarstore{
-    background: grey;
-    width: 33.33vw;
-    text-align: center;
-
-}
-.navbarclicker{
-    background: grey;
-    width: 33.33vw;
-
-    text-align: center;
- 
-}
-.navbarawards{
-    background: grey;
-    width: 33.33vw;
-
-    text-align: center;
-
+.game-tabbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: #111;
 }
 
+.game-tabbar .tabbar {
+  background: #111;
+}
 
+.navbarstore,
+.navbarclicker,
+.navbarawards {
+  background: grey;
+  width: 33.33vw;
+  text-align: center;
+}
 
-.virusIcon{
-    color: #29bcd6;
+.virusIcon {
+  color: #29bcd6;
 }

@@ -3,25 +3,24 @@ import "./style.css";
 import PageClicker from "../PageClicker";
 import PageStore from "../PageStore";
 import PageAwards from "../PageAwards";
+import { useGame } from "../../game/GameContext";
 
+function PageController() {
+  const { page } = useGame();
 
-function PageController(){
-    return(
-        <div>
-            <div>
-                
-            <div>
-                <PageClicker/>
-            </div>
-            <div>
-                <PageStore/>
-            </div>
-            <div >
-                <PageAwards/>
-            </div>
-            </div>
-        </div>
-    );
-};
+  return (
+    <div className="page-stage">
+      <div className={page === "clicker" ? "page-visible" : "page-hidden"}>
+        <PageClicker />
+      </div>
+      <div className={page === "store" ? "page-visible" : "page-hidden"}>
+        <PageStore />
+      </div>
+      <div className={page === "awards" ? "page-visible" : "page-hidden"}>
+        <PageAwards />
+      </div>
+    </div>
+  );
+}
 
 export default PageController;

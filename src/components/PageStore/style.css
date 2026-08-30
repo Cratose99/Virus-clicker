@@ -1,5 +1,5 @@
 .storePage {
-  display: none;
+  display: block;
 }
 .Pagestore-logo {
   margin-top: 4vh;
@@ -12,6 +12,7 @@
 }
 .storeheader {
   background: rgb(0, 0, 0);
+  padding-top: env(safe-area-inset-top);
   padding-bottom: 1vh;
   z-index: 2;
   position: absolute;

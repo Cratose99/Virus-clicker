@@ -38,6 +38,10 @@
   display: none;
   filter: drop-shadow(-3px -3px rgb(48, 48, 48));
 }
+.storecard-locked .scbuy {
+  opacity: 0.45;
+}
+
 .storecardtitle {
     top: 1vh;
     position: relative;
@@ -79,6 +83,10 @@
 .descspacing {
   letter-spacing: 0.5vh;
   line-height: 5vh;
+}
+.descmeta {
+  margin-top: 2vh;
+  font-size: 10px;
 }
 .descblink {
   position: absolute;

@@ -2,6 +2,13 @@
   text-align: center;
 }
 
+.clickerPage {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  position: relative;
+}
+
 .backgroundMain {
   background-image: url("../../assets/Bloodstream_Background.png");
   background-repeat: no-repeat;
@@ -25,217 +32,260 @@
   z-index: -2;
   overflow: hidden;
 }
+
+.clicker-hud {
+  position: absolute;
+  top: calc(12px + env(safe-area-inset-top));
+  left: 0;
+  right: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.clicker-title {
+  width: min(62vw, 280px);
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.clicker-count {
+  color: #fff;
+  font-size: clamp(16px, 5vw, 28px);
+  text-shadow: -3px 0 #000, 0 3px #000, 3px 0 #000, 0 -3px #000;
+  margin: 6px 0 4px;
+}
+
+.clicker-rate,
+.clicker-power {
+  color: rgb(39, 188, 214);
+  font-size: 10px;
+  line-height: 1.6;
+  text-shadow: -2px 0 #000, 0 2px #000, 2px 0 #000, 0 -2px #000;
+}
+
 .virus1 {
   height: 100%;
   width: 100%;
-  margin-top: 40%;
+  margin-top: 0;
   z-index: 10;
 }
+
 .clicker {
   z-index: 10;
-}	
-.x1 {	
-  animation: xaxis1 12s linear 2s infinite normal;	
-  z-index: -2 !important;	
-  position: fixed;	
-}	
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  width: min(70vw, 320px);
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
 
-.y1 {	
-  height: 10%;	
-  width: 10%;	
-  animation: yaxis1 12s linear 2s infinite normal;	
-}	
+.x1 {
+  animation: xaxis1 12s linear 2s infinite normal;
+  z-index: -2 !important;
+  position: fixed;
+}
 
-@keyframes xaxis1 {	
-  0% {	
-    transform: translateX(calc(5vw));	
-  }	
-  25% {	
-    transform: translateX(calc(7vw));	
-  }	
-  50% {	
-    transform: translateX(calc(25vw));	
-  }	
-  100% {	
-    transform: translateX(calc(25vw));	
-  }	
-}	
-@keyframes yaxis1 {	
-  0% {	
-    transform: translateY(calc(0vw)) scale(0.5);	
-  }	
-  40% {	
-    transform: translateY(calc(180vw)) scale(3);	
-  }	
-  100% {	
-    transform: translateY(calc(180vw)) scale(3);	
-  }	
-}	
+.y1 {
+  height: 10%;
+  width: 10%;
+  animation: yaxis1 12s linear 2s infinite normal;
+}
 
-.x2 {	
-  animation: xaxis2 9s 2s linear infinite normal;	
-  z-index: -2 !important;	
-  position: fixed;	
-}	
+@keyframes xaxis1 {
+  0% {
+    transform: translateX(calc(5vw));
+  }
+  25% {
+    transform: translateX(calc(7vw));
+  }
+  50% {
+    transform: translateX(calc(25vw));
+  }
+  100% {
+    transform: translateX(calc(25vw));
+  }
+}
+@keyframes yaxis1 {
+  0% {
+    transform: translateY(calc(0vw)) scale(0.5);
+  }
+  40% {
+    transform: translateY(calc(180vw)) scale(3);
+  }
+  100% {
+    transform: translateY(calc(180vw)) scale(3);
+  }
+}
 
-.y2 {	
-  height: 10%;	
-  width: 10%;	
-  animation: yaxis2 9s 2s linear infinite normal;	
-}	
+.x2 {
+  animation: xaxis2 9s 2s linear infinite normal;
+  z-index: -2 !important;
+  position: fixed;
+}
 
-@keyframes xaxis2 {	
-  0% {	
-    transform: translateX(calc(10vw));	
-  }	
-  25% {	
-    transform: translateX(calc(20vw));	
-  }	
-  50% {	
-    transform: translateX(calc(70vw));	
-  }	
-  100% {	
-    transform: translateX(calc(70vw));	
-  }	
-}	
+.y2 {
+  height: 10%;
+  width: 10%;
+  animation: yaxis2 9s 2s linear infinite normal;
+}
 
-@keyframes yaxis2 {	
-  0% {	
-    transform: translateY(calc(10vh)) scale(0.5);	
-  }	
-  25% {	
-    transform: translateY(calc(40vh));	
-  }	
-  50% {	
-    transform: translateY(calc(30vh)) scale(3);	
-  }	
-  100% {	
-    transform: translateY(calc(30vh)) scale(3);	
-  }	
-}	
-.x3 {	
-  animation: xaxis3 7s linear infinite normal;	
-  z-index: -1;	
-  position: fixed;	
-}	
+@keyframes xaxis2 {
+  0% {
+    transform: translateX(calc(10vw));
+  }
+  25% {
+    transform: translateX(calc(20vw));
+  }
+  50% {
+    transform: translateX(calc(70vw));
+  }
+  100% {
+    transform: translateX(calc(70vw));
+  }
+}
 
-.y3 {	
-  height: 10%;	
-  width: 10%;	
-  animation: yaxis3 7s linear infinite normal;	
-}	
+@keyframes yaxis2 {
+  0% {
+    transform: translateY(calc(10vh)) scale(0.5);
+  }
+  25% {
+    transform: translateY(calc(40vh));
+  }
+  50% {
+    transform: translateY(calc(30vh)) scale(3);
+  }
+  100% {
+    transform: translateY(calc(30vh)) scale(3);
+  }
+}
+.x3 {
+  animation: xaxis3 7s linear infinite normal;
+  z-index: -1;
+  position: fixed;
+}
 
-@keyframes xaxis3 {	
-  0% {	
-    transform: translateX(calc(-10vw));	
-  }	
-  25% {	
-    transform: translateX(calc(-15vw));	
-  }	
-  50% {	
-    transform: translateX(calc(-30vw));	
-  }	
-  100% {	
-    transform: translateX(calc(-30vw));	
-  }	
-}	
+.y3 {
+  height: 10%;
+  width: 10%;
+  animation: yaxis3 7s linear infinite normal;
+}
 
-@keyframes yaxis3 {	
-  0% {	
-    transform: translateY(calc(12vh)) scale(0.5);	
-  }	
-  25% {	
-    transform: translateY(calc(35vh));	
-  }	
-  50% {	
-    transform: translateY(calc(-20vh)) scale(3);	
-  }	
-  100% {	
-    transform: translateY(calc(-20vh)) scale(3);	
-  }	
-}	
+@keyframes xaxis3 {
+  0% {
+    transform: translateX(calc(-10vw));
+  }
+  25% {
+    transform: translateX(calc(-15vw));
+  }
+  50% {
+    transform: translateX(calc(-30vw));
+  }
+  100% {
+    transform: translateX(calc(-30vw));
+  }
+}
 
-.x4 {	
-  animation: xaxis4 8s linear infinite normal;	
-  z-index: -1;	
-  position: fixed;	
-}	
+@keyframes yaxis3 {
+  0% {
+    transform: translateY(calc(12vh)) scale(0.5);
+  }
+  25% {
+    transform: translateY(calc(35vh));
+  }
+  50% {
+    transform: translateY(calc(-20vh)) scale(3);
+  }
+  100% {
+    transform: translateY(calc(-20vh)) scale(3);
+  }
+}
 
-.y4 {	
-  height: 10%;	
-  width: 10%;	
-  animation: yaxis4 8s linear infinite normal;	
-}	
+.x4 {
+  animation: xaxis4 8s linear infinite normal;
+  z-index: -1;
+  position: fixed;
+}
 
-@keyframes xaxis4 {	
-  0% {	
-    transform: translateX(calc(0vw));	
-  }	
-  25% {	
-    transform: translateX(calc(0vw));	
-  }	
-  40% {	
-    transform: translateX(calc(30vw));	
-  }	
-  100% {	
-    transform: translateX(calc(30vw));	
-  }	
-}	
+.y4 {
+  height: 10%;
+  width: 10%;
+  animation: yaxis4 8s linear infinite normal;
+}
 
-@keyframes yaxis4 {	
-  0% {	
-    transform: translateY(calc(21vw)) scale(0.5);	
-  }	
-  25% {	
-    transform: translateY(calc(60vw));	
-  }	
-  40% {	
-    transform: translateY(calc(-20vw)) scale(3);	
-  }	
+@keyframes xaxis4 {
+  0% {
+    transform: translateX(calc(0vw));
+  }
+  25% {
+    transform: translateX(calc(0vw));
+  }
+  40% {
+    transform: translateX(calc(30vw));
+  }
+  100% {
+    transform: translateX(calc(30vw));
+  }
+}
 
-  100% {	
-    transform: translateY(calc(-20vw)) scale(3);	
-  }	
-}	
+@keyframes yaxis4 {
+  0% {
+    transform: translateY(calc(21vw)) scale(0.5);
+  }
+  25% {
+    transform: translateY(calc(60vw));
+  }
+  40% {
+    transform: translateY(calc(-20vw)) scale(3);
+  }
 
-.x5 {	
-  animation: xaxis5 8s 4s linear infinite normal;	
-  z-index: -2 !important;	
-  position: fixed;	
-}	
+  100% {
+    transform: translateY(calc(-20vw)) scale(3);
+  }
+}
 
-.y5 {	
-  height: 10%;	
-  width: 10%;	
-  animation: yaxis5 8s 4s linear infinite normal;	
-}	
+.x5 {
+  animation: xaxis5 8s 4s linear infinite normal;
+  z-index: -2 !important;
+  position: fixed;
+}
 
-@keyframes xaxis5 {	
-  0% {	
-    transform: translateX(calc(0vw));	
-  }	
-  25% {	
-    transform: translateX(calc(-5vw));	
-  }	
-  45% {	
-    transform: translateX(calc(-30vw));	
-  }	
-  100% {	
-    transform: translateX(calc(-30vw));	
-  }	
-}	
+.y5 {
+  height: 10%;
+  width: 10%;
+  animation: yaxis5 8s 4s linear infinite normal;
+}
 
-@keyframes yaxis5 {	
-  0% {	
-    transform: translateY(calc(10vw)) scale(0.5);	
-  }	
-  25% {	
-    transform: translateY(calc(40vh));	
-  }	
-  45% {	
-    transform: translateY(calc(100vh)) scale(1.6);	
-  }	
-  100% {	
-    transform: translateY(calc(100vh)) scale(1.6);	
-  }	
+@keyframes xaxis5 {
+  0% {
+    transform: translateX(calc(0vw));
+  }
+  25% {
+    transform: translateX(calc(-5vw));
+  }
+  45% {
+    transform: translateX(calc(-30vw));
+  }
+  100% {
+    transform: translateX(calc(-30vw));
+  }
+}
+
+@keyframes yaxis5 {
+  0% {
+    transform: translateY(calc(10vw)) scale(0.5);
+  }
+  25% {
+    transform: translateY(calc(40vh));
+  }
+  45% {
+    transform: translateY(calc(100vh)) scale(1.6);
+  }
+  100% {
+    transform: translateY(calc(100vh)) scale(1.6);
+  }
 }
