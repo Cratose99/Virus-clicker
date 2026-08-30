@@ -35,15 +35,15 @@
 
 .clicker-hud {
   position: absolute;
-  top: calc(12px + env(safe-area-inset-top));
+  top: calc(44px + env(safe-area-inset-top));
   left: 0;
-  right: 0;
+  width: 100%;
   z-index: 5;
   pointer-events: none;
 }
 
 .clicker-title {
-  width: min(62vw, 280px);
+  width: min(54vw, 220px);
   display: block;
   margin: 0 auto 8px;
 }
@@ -74,9 +74,9 @@
   z-index: 10;
   position: absolute;
   left: 50%;
-  top: 52%;
-  transform: translate(-50%, -50%);
-  width: min(70vw, 320px);
+  top: 50%;
+  transform: translate(-50%, -42%);
+  width: min(58vw, 240px);
   background: transparent;
   border: 0;
   padding: 0;
