@@ -2,8 +2,8 @@ import React from 'react';
 import { render } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
-  const { getByText } = render(<App />);
-  const linkElement = getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+test('renders the clicker game', () => {
+  const { getByLabelText, getByAltText } = render(<App />);
+  expect(getByAltText(/virus clicker/i)).toBeInTheDocument();
+  expect(getByLabelText(/infect/i)).toBeInTheDocument();
 });

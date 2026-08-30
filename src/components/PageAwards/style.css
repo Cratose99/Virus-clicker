@@ -1,3 +1,31 @@
-.awardsPage{
-    display: none;
+.awardsPage {
+  display: block;
+  background: #000;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+.awardsheader {
+  background: #000;
+  position: absolute;
+  top: 0;
+  width: 100vw;
+  z-index: 2;
+  padding: calc(12px + env(safe-area-inset-top)) 0 10px;
+}
+
+.Pageawards-logo {
+  width: min(50vw, 240px);
+  display: block;
+  margin: 0 auto;
+}
+
+.awardsscroll {
+  background: #000;
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  padding: 14vh 4vw 12vh;
+  overflow: auto;
 }

@@ -1,22 +1,24 @@
-.settings-logo{
-    width: 20vw;
-    right: 2vw;
-    top: 1.2vh;
-    position: absolute;
-    z-index: 2;
+.settings-button {
+  position: fixed;
+  top: calc(8px + env(safe-area-inset-top));
+  right: 8px;
+  z-index: 18;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  padding: 6px;
+  background: transparent;
 }
 
-.settings-gear{
-    width: 5vw;
-    position: absolute;
-    right: 24vw;
-    top: 1vh;
-    z-index: 2;
-}
-.settings-button{
-    border: 0;
-    padding: 0;
-   
- 
+.settings-logo {
+  width: 72px;
+  position: static;
+  z-index: 18;
 }
 
+.settings-gear {
+  width: 18px;
+  position: static;
+  z-index: 18;
+}

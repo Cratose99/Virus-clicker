@@ -1,6 +1,12 @@
-.pages{
-    width: 33.33vw;
-    text-align: center ;
-    margin-left: 0;
-    margin-right: 0
+.page-stage {
+  width: 100vw;
+  height: 100vh;
+}
+
+.page-visible {
+  display: block;
+}
+
+.page-hidden {
+  display: none;
 }

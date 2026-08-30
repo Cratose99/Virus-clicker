@@ -1,0 +1,39 @@
+.awards-section {
+  margin-bottom: 24px;
+}
+
+.awards-heading {
+  color: rgb(39, 188, 214);
+  font-size: 12px;
+  margin: 0 0 12px;
+}
+
+.award-card,
+.record-card {
+  border: 3px solid rgb(39, 188, 214);
+  padding: 12px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.award-on {
+  background: rgba(39, 188, 214, 0.12);
+}
+
+.award-off {
+  opacity: 0.45;
+}
+
+.award-name,
+.record-label {
+  color: rgb(39, 188, 214);
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.award-desc,
+.record-value {
+  color: #fff;
+  font-size: 10px;
+  line-height: 1.6;
+}

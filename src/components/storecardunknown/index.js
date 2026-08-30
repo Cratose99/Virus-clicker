@@ -12,9 +12,9 @@ function Storecardunknown(props) {
         <p className="storecardtitle">???</p>
       </div>
 
-      <p className="storecardcost">??????????</p>
+      <p className="storecardcost">Coming soon</p>
       <div>
-        <p className="storecardowned">NA</p>
+        <p className="storecardowned">Locked</p>
       </div>
       <div className="storecarddesc">
         <p className="Pixlefont descspacing">{props.desc}</p>

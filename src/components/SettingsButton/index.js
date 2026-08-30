@@ -2,25 +2,28 @@ import React from "react";
 import "./style.css";
 import settings from "../../assets/Settings_White.PNG";
 import gear from "../../assets/Gear_White.png";
-// import Settings from "../PageSettings";
+import { useGame } from "../../game/GameContext";
 
 function SettingsButton() {
-  function DisplaySettings() {
-    const settings = document.querySelector(".settingsbox");
-    const settingsbutton = document.querySelector(".settings-button");
-    settings.style.display = "block";
-    settingsbutton.style.display = "none";
+  const { settingsOpen, setSettingsOpen } = useGame();
+
+  if (settingsOpen) {
+    return null;
   }
 
   return (
     <div>
-      <div>
-        <button className="settings-button" onClick={DisplaySettings}>
-          <img className="settings-gear" src={gear} alt="gear"></img>
-          <img className="settings-logo" src={settings} alt="Settings"></img>
-        </button>
-      </div>
+      <button
+        type="button"
+        className="settings-button"
+        onClick={() => setSettingsOpen(true)}
+        aria-label="Open settings"
+      >
+        <img className="settings-gear" src={gear} alt="" />
+        <img className="settings-logo" src={settings} alt="Settings" />
+      </button>
     </div>
   );
 }
+
 export default SettingsButton;

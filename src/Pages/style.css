@@ -1,4 +1,81 @@
-*{
-    font-family: 'Press Start 2P' !important;
+* {
+  font-family: "Press Start 2P" !important;
+  box-sizing: border-box;
+}
 
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  position: fixed;
+  touch-action: manipulation;
+}
+
+.app-shell {
+  min-height: 100%;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.Pixlefont {
+  font-family: "Press Start 2P";
+  color: rgb(39, 188, 214);
+}
+
+.game-toasts {
+  position: fixed;
+  top: calc(10px + env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 40;
+  width: min(90vw, 420px);
+  pointer-events: none;
+}
+
+.game-toast {
+  background: rgba(0, 0, 0, 0.88);
+  border: 3px solid rgb(39, 188, 214);
+  color: rgb(39, 188, 214);
+  font-size: 10px;
+  line-height: 1.5;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.click-floaters {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 30;
+}
+
+.click-floater {
+  position: fixed;
+  color: #fff;
+  font-size: 12px;
+  text-shadow: -2px 0 #000, 0 2px #000, 2px 0 #000, 0 -2px #000;
+  animation: floatAway 0.7s ease-out forwards;
+}
+
+@keyframes floatAway {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -48px);
+  }
 }
